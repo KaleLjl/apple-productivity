@@ -1,5 +1,7 @@
 # Apple Productivity
 
+[English](README.md) | [简体中文](README_zh-CN.md)
+
 Apple Productivity is a Codex plugin for coordinating Apple Calendar, Reminders, and Notes through native macOS integrations.
 
 ## What it does
