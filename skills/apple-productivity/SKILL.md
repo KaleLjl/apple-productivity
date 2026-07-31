@@ -1,9 +1,9 @@
 ---
-name: apple-native-productivity
-description: Manage and coordinate Apple Calendar, Reminders, and Notes on macOS. Use for checking or changing schedules and reminders, creating or organizing Apple Notes, daily or weekly reviews, meeting preparation and follow-up, turning notes into tasks, and workflows that combine two or more Apple productivity apps.
+name: apple-productivity
+description: Apple Productivity manages and coordinates Apple Calendar, Reminders, and Notes on macOS. Use for checking or changing schedules and reminders, creating or organizing Apple Notes, daily or weekly reviews, meeting preparation and follow-up, turning notes into tasks, and workflows that combine two or more Apple productivity apps.
 ---
 
-# Apple Native Productivity
+# Apple Productivity
 
 Use `apple-events` for Calendar and Reminders. Use `apple-notes` for Notes. Prefer focused native tools over UI automation.
 
