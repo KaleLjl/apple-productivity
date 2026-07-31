@@ -1,7 +1,7 @@
 {
-  "name": "apple-native-productivity",
+  "name": "apple-productivity",
   "version": "0.1.0+codex.20260730033606",
-  "description": "Coordinate Apple Calendar, Reminders, and Notes with safe native workflows on macOS.",
+  "description": "Apple Productivity coordinates Calendar, Reminders, and Notes with safe native workflows on macOS.",
   "author": {
     "name": "lijialei"
   },
@@ -16,9 +16,9 @@
   ],
   "skills": "./skills/",
   "interface": {
-    "displayName": "Apple Native Productivity",
-    "shortDescription": "Coordinate Apple Calendar, Reminders, and Notes.",
-    "longDescription": "A macOS productivity workflow for reviewing schedules and tasks, managing Apple Notes, preparing and following up on meetings, and safely coordinating changes across Calendar, Reminders, and Notes.",
+    "displayName": "Apple Productivity",
+    "shortDescription": "Apple Productivity for Calendar, Reminders, and Notes.",
+    "longDescription": "Apple Productivity is a macOS workflow for reviewing schedules and tasks, managing Apple Notes, preparing and following up on meetings, and safely coordinating changes across Calendar, Reminders, and Notes.",
     "developerName": "lijialei",
     "category": "Productivity",
     "capabilities": [

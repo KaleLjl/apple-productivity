@@ -1,4 +1,0 @@
-interface:
-  display_name: "Apple Native Productivity"
-  short_description: "Coordinate Apple Calendar, Reminders, and Notes"
-  default_prompt: "Use $apple-native-productivity to review today’s Apple Calendar events and unfinished reminders."

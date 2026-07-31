@@ -1,6 +1,6 @@
-# Apple Native Productivity
+# Apple Productivity
 
-A Codex plugin for coordinating Apple Calendar, Reminders, and Notes through native macOS integrations.
+Apple Productivity is a Codex plugin for coordinating Apple Calendar, Reminders, and Notes through native macOS integrations.
 
 ## What it does
 
@@ -26,7 +26,7 @@ The plugin pins these MCP servers:
 ```text
 .codex-plugin/plugin.json
 .mcp.json
-skills/apple-native-productivity/
+skills/apple-productivity/
 ```
 
 Download the versioned ZIP from GitHub Releases and extract it as a local Codex plugin source.

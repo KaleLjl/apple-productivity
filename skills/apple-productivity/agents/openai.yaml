@@ -1,0 +1,4 @@
+interface:
+  display_name: "Apple Productivity"
+  short_description: "Apple Productivity for Calendar, Reminders, and Notes"
+  default_prompt: "Use $apple-productivity to review today’s Apple Calendar events and unfinished reminders."
